@@ -1,0 +1,206 @@
+{
+  "repo_name": ".",
+  "repo_fingerprint": "cd3411f4730f601ae1e2db2ba457f38ebf0ece95",
+  "file_count": 57,
+  "docs_count": 58,
+  "bytes_written": 827318,
+  "words_estimated": 81233,
+  "timestamp_start": "2025-11-15T09:51:29.109627",
+  "timestamp_end": "2025-11-15T09:54:34.963330",
+  "generator_version": "1.0.0",
+  "files": [
+    {
+      "path": "Data_Transformation/Data_Problem.txt",
+      "type": "text",
+      "size": 7522,
+      "docs": "Data_Transformation/Data_Problem.txt_docs.md",
+      "keywords": "Data_Transformation/Data_Problem.txt_kw.md"
+    },
+    {
+      "path": "Data_Transformation/Train_Test_Builder/Train_Test_Builder.ipynb",
+      "type": "text",
+      "size": 47123,
+      "docs": "Data_Transformation/Train_Test_Builder/Train_Test_Builder.ipynb_docs.md",
+      "keywords": "Data_Transformation/Train_Test_Builder/Train_Test_Builder.ipynb_kw.md"
+    },
+    {
+      "path": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2.csv",
+      "type": "text",
+      "size": 6217396,
+      "docs": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2.csv_docs.md",
+      "keywords": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2.csv_kw.md"
+    },
+    {
+      "path": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_DOWN.csv",
+      "type": "text",
+      "size": 8193762,
+      "docs": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_DOWN.csv_docs.md",
+      "keywords": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_DOWN.csv_kw.md"
+    },
+    {
+      "path": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_UP.csv",
+      "type": "text",
+      "size": 6752803,
+      "docs": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_UP.csv_docs.md",
+      "keywords": "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_UP.csv_kw.md"
+    },
+    {
+      "path": "Data_Transformation/order book data/Data_Transformation_Code.ipynb",
+      "type": "text",
+      "size": 63031,
+      "docs": "Data_Transformation/order book data/Data_Transformation_Code.ipynb_docs.md",
+      "keywords": "Data_Transformation/order book data/Data_Transformation_Code.ipynb_kw.md"
+    },
+    {
+      "path": "Data_Transformation/order book data/order_book_3_2014_1_2.csv",
+      "type": "text",
+      "size": 3292,
+      "docs": "Data_Transformation/order book data/order_book_3_2014_1_2.csv_docs.md",
+      "keywords": "Data_Transformation/order book data/order_book_3_2014_1_2.csv_kw.md"
+    },
+    {
+      "path": "Feature_Selection/SGX_A50_Market_Feature.ipynb",
+      "type": "text",
+      "size": 1393874,
+      "docs": "Feature_Selection/SGX_A50_Market_Feature.ipynb_docs.md",
+      "keywords": "Feature_Selection/SGX_A50_Market_Feature.ipynb_kw.md"
+    },
+    {
+      "path": "Feature_Selection/Train_Test_Data_Builder_Feature_Depth_Extractor.ipynb",
+      "type": "text",
+      "size": 3899308,
+      "docs": "Feature_Selection/Train_Test_Data_Builder_Feature_Depth_Extractor.ipynb_docs.md",
+      "keywords": "Feature_Selection/Train_Test_Data_Builder_Feature_Depth_Extractor.ipynb_kw.md"
+    },
+    {
+      "path": "Feature_Selection/Train_Test_Data_Builder_Feature_Rise_Extractor.ipynb",
+      "type": "text",
+      "size": 768567,
+      "docs": "Feature_Selection/Train_Test_Data_Builder_Feature_Rise_Extractor.ipynb_docs.md",
+      "keywords": "Feature_Selection/Train_Test_Data_Builder_Feature_Rise_Extractor.ipynb_kw.md"
+    },
+    {
+      "path": "Graph/CV_Best_Model.png",
+      "type": "binary",
+      "size": 286925,
+      "docs": "Graph/CV_Best_Model.png_docs.md"
+    },
+    {
+      "path": "Graph/P_L.png",
+      "type": "binary",
+      "size": 221221,
+      "docs": "Graph/P_L.png_docs.md"
+    },
+    {
+      "path": "Graph/Price_B1A1.png",
+      "type": "binary",
+      "size": 171990,
+      "docs": "Graph/Price_B1A1.png_docs.md"
+    },
+    {
+      "path": "Graph/Quantity.png",
+      "type": "binary",
+      "size": 485568,
+      "docs": "Graph/Quantity.png_docs.md"
+    },
+    {
+      "path": "Graph/depth.png",
+      "type": "binary",
+      "size": 73459,
+      "docs": "Graph/depth.png_docs.md"
+    },
+    {
+      "path": "Graph/pipline.png",
+      "type": "binary",
+      "size": 206523,
+      "docs": "Graph/pipline.png_docs.md"
+    },
+    {
+      "path": "Graph/prediction.png",
+      "type": "binary",
+      "size": 89940,
+      "docs": "Graph/prediction.png_docs.md"
+    },
+    {
+      "path": "Model_Selection/Model_Selection.ipynb",
+      "type": "text",
+      "size": 892403,
+      "docs": "Model_Selection/Model_Selection.ipynb_docs.md",
+      "keywords": "Model_Selection/Model_Selection.ipynb_kw.md"
+    },
+    {
+      "path": "README.md",
+      "type": "text",
+      "size": 1039,
+      "docs": "README.md_docs.md",
+      "keywords": "README.md_kw.md"
+    },
+    {
+      "path": "repo_book_gen.py",
+      "type": "text",
+      "size": 40169,
+      "docs": "repo_book_gen.py_docs.md",
+      "keywords": "repo_book_gen.py_kw.md"
+    }
+  ],
+  "checksums": {
+    "README.md": "6dacbb16aace8a180794576b6761c44e71ff91cc1145d2425ac4432647649894",
+    "README.md_docs.md": "b8fa007bc07c84532adf9f7b657699c5747e52ca5b5bc83fa097e8c05ebf67f4",
+    "comprehensive_book.md": "d3e1879dc19e8894bff6d236d4a41c3e1e0f6c6873ebc6c202edaffda2cdc9b8",
+    "keywords.md": "8e87a965d0993970bab0a9ff74508841f582f165524845cd98b4c5f3080eca2c",
+    "verification_report.md": "239f73216fd1812ec56235607b2be980d5c88b0d61f5ec630efb94959a16aafc",
+    "repo_book_gen.py_docs.md": "0125768d4dad5d4895e893bcd6806896196c75586a69dbd1d581daefb77fa1fe",
+    "index.md": "443670f97aa86b91535592a9f1cbab1ac1932345c0ba23974b2caace38567b39",
+    "doc.md": "e8a8f9617b082e3e2a590dae989225df7a5f312042788a10fde9f0a9d6cf5001",
+    "README.md_kw.md": "178f9deb10c417cac6888782bfd9d15cf4841a13a5121e9af9c47ba1bb6f8c80",
+    "repo_book_gen.py_kw.md": "11c67fa2de70b5de60bbf2808c7e0d8c286598e5c7a1a9b99f3188f4bc5801a6",
+    "sub.md": "873aea9014ac64c65f3dbe366eca456e6ad70fb8a2a38522f6430b5241bdc453",
+    "Data_Transformation/Data_Problem.txt_kw.md": "415464e31b2d3a7b90ac6964b4b10fd47d18ded4aba4c890e7b1a0dbf32a60c7",
+    "Data_Transformation/index.md": "56ed454a7ea72ac8bb6ea8d8132313cc11c241f1dde62759d3d053efa89502ac",
+    "Data_Transformation/doc.md": "7ef3032f8e4ef714fbc20e54dc8a26ea2d06ab50c793d3f128fda6cb6fbfa4c4",
+    "Data_Transformation/Data_Problem.txt_docs.md": "e3f32485cf35164988564224838098738b37a39548a916cf2fb342105bfa28f4",
+    "Data_Transformation/sub.md": "da3a3160f9876374aae19ca3cfd22013f6c5e94187a3f2ffa404afeb55896813",
+    "Data_Transformation/order book data/order_book_3_2014_1_2.csv_docs.md": "27b7ea83f0634d3063c4cae10f21b2a169bea463f54b8dfc7222b8b9804d6fb3",
+    "Data_Transformation/order book data/Data_Transformation_Code.ipynb_docs.md": "b6b609e9a3d6de44e22befebfbcba8391f143c6f49095406de1dfe0655890e22",
+    "Data_Transformation/order book data/index.md": "8ec32f1e0c0c56e472915846e601004af5bb7b5cc88eaa547296cb916b710cbf",
+    "Data_Transformation/order book data/doc.md": "a9cf49375dfb7be93a9d944c8579d9fd3d5c4593ce297e79b2db3a606ab69294",
+    "Data_Transformation/order book data/order_book_3_2014_1_2.csv_kw.md": "030495b6da819e9cce008a70addb7ebad05ec5843d8c27701e49c725782ee630",
+    "Data_Transformation/order book data/Data_Transformation_Code.ipynb_kw.md": "32dc2c46cc5a34832ba105f4ff96ab51cd57c94bcca9ec707ffd7a65bc26e567",
+    "Data_Transformation/order book data/sub.md": "6331ad3fad22114a478b26199b355f518fbcc5470d378d79b1743db6e3a69840",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2.csv_docs.md": "2d365d54b9b3f8b0b1f64f75800c3733e3a67fd77e9a9d4a669701f785a0a494",
+    "Data_Transformation/Train_Test_Builder/Train_Test_Builder.ipynb_docs.md": "3e9eb7dd91446834455a64d350ca01d2ac66e6a5a9b9107b0f540e7abdc59cd3",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_DOWN.csv_docs.md": "f120ab639685af01fb3bcdd1638635d4896bd0ef1d796e1b5404885027286663",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_UP.csv_kw.md": "6b9da85c8b35836ae3adb0e1ed3fddc57e9cb442dd4405d6a489139dcf3ed3fd",
+    "Data_Transformation/Train_Test_Builder/index.md": "1dcd99875a470d712fe59816eea6ca2837b297aacdc311fa85aac91323540a41",
+    "Data_Transformation/Train_Test_Builder/doc.md": "0801e15626436b569537cc0a3a18c8bf9302623b9380efbdebbf8ee190f8f147",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_UP.csv_docs.md": "d926efd2d0b04a682943bf5a7b70012ebc762738a83c878729894ea24e66da34",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2.csv_kw.md": "074f6d0199af1b3680bdab00abae162dee393caaefb0aee05b0fc26d27ec6b48",
+    "Data_Transformation/Train_Test_Builder/order_book_3_2014_1_2_DOWN.csv_kw.md": "1ad3a3670a29d98ff0f3969482d30c95a48c4a311c41405fad3f87f4dbc95dee",
+    "Data_Transformation/Train_Test_Builder/Train_Test_Builder.ipynb_kw.md": "b868c1852b90431bd734eacc1f98db0e2b71d81144dc461c9f17ef25552b0819",
+    "Data_Transformation/Train_Test_Builder/sub.md": "095da9499d57bcd0bcd44f5944a82a1d384500eef1fcdd6ae63cae5a2564edab",
+    "Model_Selection/Model_Selection.ipynb_docs.md": "b6ec75895970a968f90503eda4e4d7c984d06633bf81a6798feb8358dc1f80a6",
+    "Model_Selection/Model_Selection.ipynb_kw.md": "93af7aba7e16714d65b2a245f91ba8a196effe7f086371a638294325bdbc0509",
+    "Model_Selection/index.md": "95fe5990a868f1016492359bf969b532e8c6fa32bc69092f52bc0c0828be2af0",
+    "Model_Selection/doc.md": "871ab217db3aa75ebe949b3ac47e0f7413d74d43a40ac2ec7f5a17d234ee31dd",
+    "Model_Selection/sub.md": "6dd177933db8d39227d323e042406ac7f67b99a39ef8e791546530ab3f178919",
+    "Feature_Selection/Train_Test_Data_Builder_Feature_Depth_Extractor.ipynb_kw.md": "e23ea0edad0e6056a45bfba8040e53921a48b84bbbcb47e5b277bf0e1f3b414e",
+    "Feature_Selection/Train_Test_Data_Builder_Feature_Rise_Extractor.ipynb_kw.md": "f625846ed3a40fd8ab9967ff3f83e5e6c94ff54a2b66360ecf0d4807cdcc2395",
+    "Feature_Selection/Train_Test_Data_Builder_Feature_Rise_Extractor.ipynb_docs.md": "d4cc16c87bbf61b19c1acc3a74c91f6db8b498c5de92e5ca2840ba8532da53dc",
+    "Feature_Selection/index.md": "30258327bec6a45dcf9163f853595c73c1839fd6e6afe2af0f34cb8f47a0cfa9",
+    "Feature_Selection/doc.md": "66b92ab1a15af8a28441095f9af538f7ff73bcd6028014493d11d8eab2613896",
+    "Feature_Selection/SGX_A50_Market_Feature.ipynb_docs.md": "bba125a6c71a09bf5970f3e5891a78dfe92d01069775f37edaa5eea741e29c79",
+    "Feature_Selection/Train_Test_Data_Builder_Feature_Depth_Extractor.ipynb_docs.md": "b154ce8cdd811d0b4cd823aca29d9e7a161cf62f8ecf8c826ab4765326c3437a",
+    "Feature_Selection/SGX_A50_Market_Feature.ipynb_kw.md": "dbb35e9ed3b5136db82664c49f077664c7bae5cd2184752ba88dc18aaabb1e47",
+    "Feature_Selection/sub.md": "a68fc9f1d438468ad761eac00342cabfe90474728ec17805399c60664b495eb7",
+    "Graph/CV_Best_Model.png_docs.md": "1740176d2e5ef6a4865a9acefb8070dabce00ac6e6e4157bed6eaefd3386d3e5",
+    "Graph/pipline.png_docs.md": "75f3d7948e73ebe9c3116a76120ef8617cb717e3ac22af391fad43cf7b26b38e",
+    "Graph/Quantity.png_docs.md": "af0401fcb684cb9c93e93af1e1c07e12a6974f3ca6d0921c988298a125b560a8",
+    "Graph/index.md": "ad94bf6294b9c822e10f866e82f2dc3d08c0235da3ae66a107726a85b2f888dd",
+    "Graph/depth.png_docs.md": "9d20de7283ad17e8432e254bc7d40555e65d31d948d06440c53a068f368c190e",
+    "Graph/doc.md": "15dcb5747fdb0a9daebc616945de9c2cdd5c0719c5420e343fffd54284470275",
+    "Graph/Price_B1A1.png_docs.md": "fc919245210495cdbb4fdc7e16036eda3d7d85a4909c78db590c783250c470c0",
+    "Graph/prediction.png_docs.md": "fb43eabb699c44ade7a9351e1a1fd8406003447da2d0dec1370f3cbc08cf9d51",
+    "Graph/sub.md": "545831c2bf364c30ccc1e4d9f8b881761073e11ec0036eb01a4daa48fdeb3616",
+    "Graph/P_L.png_docs.md": "0d018a7053f432c6c763ae93c53dfcfbfb28c99909c0fc9f8253264edba5de44"
+  }
+}
